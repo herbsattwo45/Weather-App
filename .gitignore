@@ -1,0 +1,7 @@
+# .gitignore file content
+# ----------------------------------------------------
+# Ignore environment variable files to protect secrets
+.env
+# You might also want to ignore Node.js dependencies
+node_modules/
+# ----------------------------------------------------
